@@ -1,5 +1,5 @@
 /* =====================================================================
-   Torneo Tennis Singolo - logica condivisa (v2: numero di giocatori variabile)
+   TORNEO DI TENNIS MASCHILE - logica condivisa (numero di giocatori variabile)
    - index.html  (window.APP_MODE = 'public') : sola lettura
    - admin.html  (window.APP_MODE = 'admin')  : modifica + salvataggio su GitHub
    I dati sono in data/torneo.json (database JSON nel repository).
@@ -11,7 +11,7 @@
 
 const CONFIG = {
   owner: 'Ortigia',
-  repo: 'index',
+  repo: 'torneo-maschile',
   branch: 'main',
   dataPath: 'data/torneo.json',
   logPath: 'data/log.json',
@@ -33,14 +33,7 @@ const ROUND_SHORT = {
 
 const DEFAULT_CONFIG = { campi: 3, slotMin: 25, start: '09:00', giorni: 1 };
 
-const DEFAULT_NAMES = [
-  "BOVI C.", "CORTESE S.", "CULLEMI S.", "MANFRE M.", "CORSO A.",
-  "LIZZIO G.", "MONCADA V.", "ACCARDO A.", "ARMENIA G.", "ATANASIO F.",
-  "CRUCITTI A.", "DI GREGORIO G.", "DI PAOLA D.", "FARACI R.", "RIDOLFO F.",
-  "TROIA S.", "TROIA L.", "LANZA M.", "CONFALONE F.", "GIANNI G.",
-  "MANIA G.", "MUSCO O.", "PILADE R.", "BELLUOMO L.", "SPATOLA A.",
-  "GIANSIRACUSA D."
-];
+const DEFAULT_NAMES = Array.from({ length: 16 }, (_, i) => 'Giocatore ' + (i + 1));
 
 /* ---------------------------------------------------------------------
    Utilità
@@ -363,13 +356,13 @@ function renderShell() {
             <path d="M27 34 L32 42 L37 34" stroke="#ffffff" stroke-width="2.5" fill="none"/>
             <rect x="30" y="42" width="4" height="16" rx="2" fill="#ffffff"/>
           </g>
-          <circle cx="32" cy="49" r="7.5" fill="#bef264" stroke="#365314" stroke-width="1.5"/>
+          <circle cx="32" cy="49" r="7.5" fill="#bae6fd" stroke="#075985" stroke-width="1.5"/>
           <path d="M26.5 44.5 C30 47.5, 30 50.5, 26.5 53.5" stroke="#ffffff" stroke-width="1.4" fill="none"/>
           <path d="M37.5 44.5 C34 47.5, 34 50.5, 37.5 53.5" stroke="#ffffff" stroke-width="1.4" fill="none"/>
         </svg>
       </div>
       <div>
-        <h1 id="headerTitle">Torneo Tennis Singolo</h1>
+        <h1 id="headerTitle">TORNEO DI TENNIS MASCHILE</h1>
         <div class="header-subtitle" id="headerSubtitle"></div>
       </div>
     </div>
@@ -389,7 +382,7 @@ ${statusBar}
   <div id="sec-groups" class="section active">
     <div class="hero-strip">
       <svg width="110" height="66" viewBox="0 0 110 66" fill="none" style="flex-shrink:0;">
-        <rect x="4" y="4" width="102" height="58" rx="6" fill="#c85228" stroke="#9e3a16" stroke-width="2"/>
+        <rect x="4" y="4" width="102" height="58" rx="6" fill="#0284c7" stroke="#075985" stroke-width="2"/>
         <rect x="14" y="10" width="82" height="46" fill="none" stroke="#ffffff" stroke-width="1.6"/>
         <line x1="14" y1="16" x2="96" y2="16" stroke="#ffffff" stroke-width="1.1"/>
         <line x1="14" y1="50" x2="96" y2="50" stroke="#ffffff" stroke-width="1.1"/>
@@ -397,7 +390,7 @@ ${statusBar}
         <line x1="33" y1="16" x2="33" y2="50" stroke="#ffffff" stroke-width="1.1"/>
         <line x1="77" y1="16" x2="77" y2="50" stroke="#ffffff" stroke-width="1.1"/>
         <line x1="33" y1="33" x2="77" y2="33" stroke="#ffffff" stroke-width="1.1"/>
-        <circle cx="72" cy="24" r="4" fill="#bef264" stroke="#365314" stroke-width="1"/>
+        <circle cx="72" cy="24" r="4" fill="#bae6fd" stroke="#075985" stroke-width="1"/>
       </svg>
       <div class="hero-strip-text" id="groupsHeroText"></div>
     </div>
@@ -422,7 +415,7 @@ ${statusBar}
         <path d="M44 16 H51 C53 16 54 18 54 20 C54 25 50 28 44 28" stroke="#b45309" stroke-width="2.5" fill="none"/>
         <rect x="29" y="38" width="6" height="10" fill="#d97706"/>
         <rect x="21" y="48" width="22" height="6" rx="2" fill="#78350f"/>
-        <circle cx="50" cy="48" r="6.5" fill="#bef264" stroke="#3f6212" stroke-width="1.5"/>
+        <circle cx="50" cy="48" r="6.5" fill="#bae6fd" stroke="#075985" stroke-width="1.5"/>
         <path d="M45.5 44.5 C48.5 47, 48.5 49, 45.5 51.5" stroke="#ffffff" stroke-width="1.3" fill="none"/>
       </svg>
       <div class="hero-strip-text" id="bracketHeroText"></div>
@@ -490,8 +483,8 @@ function renderTexts() {
   const ko = state.ko;
   const set = (id, html) => { const el = document.getElementById(id); if (el) el.innerHTML = html; };
 
-  set('headerTitle', 'Torneo Tennis Singolo · ' + N + ' Giocatori (Tutti Qualificati)');
-  set('headerSubtitle', groupKeys().length + ' gironi (set al meglio dei 4 game) → tabellone a eliminazione diretta da ' +
+  set('headerTitle', 'TORNEO DI TENNIS MASCHILE');
+  set('headerSubtitle', N + ' giocatori · ' + groupKeys().length + ' gironi (set al meglio dei 4 game) → tabellone a eliminazione diretta da ' +
     ko.size + ' (set al meglio dei 6 game, tie break sul 6 pari)');
 
   set('rulesInner', `
@@ -1036,7 +1029,7 @@ function exportJSON() {
   const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = 'torneo-singolo.json';
+  a.download = 'torneo-maschile.json';
   a.click();
 }
 

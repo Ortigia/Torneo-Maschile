@@ -6,7 +6,7 @@
    - Controllo di conflitto tramite meta.revision e expectedHeadOid
    ===================================================================== */
 
-const TOKEN_KEY = 'ortigia_admin_token';
+const TOKEN_KEY = 'ortigia_maschile_admin_token';
 const API = 'https://api.github.com';
 
 let token = null;
