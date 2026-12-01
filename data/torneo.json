@@ -1,11 +1,11 @@
 {
   "meta": {
-    "revision": 4,
-    "updatedAt": "2026-12-01T08:24:12.268Z",
+    "revision": 5,
+    "updatedAt": "2026-12-01T09:25:20.274Z",
     "updatedBy": "Ortigia"
   },
   "config": {
-    "campi": 3,
+    "campi": 2,
     "slotMin": 25,
     "start": "09:00",
     "giorni": 1
@@ -15,8 +15,8 @@
       "name": "Girone A",
       "players": [
         "ATANASIO FEDERICO",
-        "FARACI RAFFAELE",
         "FERRER DAVO' RICCARDO MANUEL",
+        "GIANNI GIULIO",
         "GIANSIRACUSA DANIELE"
       ],
       "matches": [
@@ -73,9 +73,9 @@
     "B": {
       "name": "Girone B",
       "players": [
-        "CATALANO ANGELO",
-        "DI GREGORIO GINO",
-        "GIANNI GIULIO",
+        "DI PAOLA DARIO",
+        "FARACI RAFFAELE",
+        "MACALUSO FABRIZIO",
         "SPATOLA ANDREA"
       ],
       "matches": [
@@ -132,9 +132,9 @@
     "C": {
       "name": "Girone C",
       "players": [
-        "DI PAOLA DARIO",
-        "CRUCITTI ANDREA",
-        "MACALUSO FABRIZIO",
+        "MANIA GIUSEPPE",
+        "DI GREGORIO GINO",
+        "PILADE ROBERTO",
         "BELLUOMO LORENZO"
       ],
       "matches": [
@@ -191,9 +191,9 @@
     "D": {
       "name": "Girone D",
       "players": [
-        "MANIA GIUSEPPE",
-        "CONFALONE FORTUNATO",
-        "PILADE ROBERTO",
+        "SIGNINI FRANCESCO",
+        "CRUCITTI ANDREA",
+        "PRATO SANZARO GABRIELE",
         "ZAPPULLA RENATO"
       ],
       "matches": [
@@ -250,9 +250,9 @@
     "E": {
       "name": "Girone E",
       "players": [
-        "SIGNINI FRANCESCO",
-        "CATANIA VINCENZO",
-        "PRATO SANZARO GABRIELE",
+        "ACCARDO ALESSANDRO",
+        "CONFALONE FORTUNATO",
+        "RIZZO DARIO",
         "TROIA LINO"
       ],
       "matches": [
@@ -309,57 +309,32 @@
     "F": {
       "name": "Girone F",
       "players": [
-        "ACCARDO ALESSANDRO",
-        "CANTONE FRANCESCO",
-        "RIZZO DARIO",
-        "TROIA LORENZO"
+        "ARMENIA GIANMARCO",
+        "CATANIA VINCENZO",
+        "TROIA STEFANO"
       ],
       "matches": [
         {
           "id": "F1",
           "turn": "T1",
-          "p1": 0,
-          "p2": 3,
+          "p1": 1,
+          "p2": 2,
           "s1": "",
           "s2": ""
         },
         {
           "id": "F2",
-          "turn": "T1",
-          "p1": 1,
+          "turn": "T2",
+          "p1": 0,
           "p2": 2,
           "s1": "",
           "s2": ""
         },
         {
           "id": "F3",
-          "turn": "T2",
-          "p1": 0,
-          "p2": 2,
-          "s1": "",
-          "s2": ""
-        },
-        {
-          "id": "F4",
-          "turn": "T2",
-          "p1": 1,
-          "p2": 3,
-          "s1": "",
-          "s2": ""
-        },
-        {
-          "id": "F5",
           "turn": "T3",
           "p1": 0,
           "p2": 1,
-          "s1": "",
-          "s2": ""
-        },
-        {
-          "id": "F6",
-          "turn": "T3",
-          "p1": 2,
-          "p2": 3,
           "s1": "",
           "s2": ""
         }
@@ -368,9 +343,9 @@
     "G": {
       "name": "Girone G",
       "players": [
-        "ARMENIA GIANMARCO",
         "BALDACCHINO DANTE",
-        "TROIA STEFANO"
+        "CANTONE FRANCESCO",
+        "TROIA LORENZO"
       ],
       "matches": [
         {
@@ -402,7 +377,7 @@
   },
   "ko": {
     "size": 32,
-    "byes": 5,
+    "byes": 6,
     "rounds": [
       {
         "key": "r1",
@@ -600,13 +575,14 @@
             "short": "Prelim. 15",
             "label": "Prelim. 15 (#6 vs #27)",
             "t1": "Seed #6",
-            "t2": "Seed #27",
+            "t2": "BYE",
             "s1": "",
             "s2": "",
             "seeds": [
               6,
               27
-            ]
+            ],
+            "bye": true
           },
           {
             "id": "r1-16",
@@ -694,7 +670,7 @@
             "id": "r2-8",
             "short": "Ottavo 8",
             "label": "Ottavo 8",
-            "t1": "Vinc. Prelim. 15",
+            "t1": "Seed #6",
             "t2": "Vinc. Prelim. 16",
             "s1": "",
             "s2": ""
