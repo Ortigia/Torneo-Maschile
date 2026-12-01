@@ -1,7 +1,7 @@
 {
   "meta": {
-    "revision": 3,
-    "updatedAt": "2026-11-29T17:36:24.382Z",
+    "revision": 4,
+    "updatedAt": "2026-12-01T08:24:12.268Z",
     "updatedBy": "Ortigia"
   },
   "config": {
@@ -14,10 +14,10 @@
     "A": {
       "name": "Girone A",
       "players": [
-        "ACCARDO A.",
-        "SPATOLA A.",
-        "GIANSIRACUSA D.",
-        "GIANNI G."
+        "ATANASIO FEDERICO",
+        "FARACI RAFFAELE",
+        "FERRER DAVO' RICCARDO MANUEL",
+        "GIANSIRACUSA DANIELE"
       ],
       "matches": [
         {
@@ -25,58 +25,58 @@
           "turn": "T1",
           "p1": 0,
           "p2": 3,
-          "s1": "4",
-          "s2": "3"
+          "s1": "",
+          "s2": ""
         },
         {
           "id": "A2",
           "turn": "T1",
           "p1": 1,
           "p2": 2,
-          "s1": "4",
-          "s2": "3"
+          "s1": "",
+          "s2": ""
         },
         {
           "id": "A3",
           "turn": "T2",
           "p1": 0,
           "p2": 2,
-          "s1": "3",
-          "s2": "4"
+          "s1": "",
+          "s2": ""
         },
         {
           "id": "A4",
           "turn": "T2",
           "p1": 1,
           "p2": 3,
-          "s1": "1",
-          "s2": "4"
+          "s1": "",
+          "s2": ""
         },
         {
           "id": "A5",
           "turn": "T3",
           "p1": 0,
           "p2": 1,
-          "s1": "4",
-          "s2": "3"
+          "s1": "",
+          "s2": ""
         },
         {
           "id": "A6",
           "turn": "T3",
           "p1": 2,
           "p2": 3,
-          "s1": "3",
-          "s2": "4"
+          "s1": "",
+          "s2": ""
         }
       ]
     },
     "B": {
       "name": "Girone B",
       "players": [
-        "CONFALONE F.",
-        "MUSCO O.",
-        "BUCCHIERI G.",
-        "SIGNINI F."
+        "CATALANO ANGELO",
+        "DI GREGORIO GINO",
+        "GIANNI GIULIO",
+        "SPATOLA ANDREA"
       ],
       "matches": [
         {
@@ -132,10 +132,10 @@
     "C": {
       "name": "Girone C",
       "players": [
-        "ATANASIO F.",
-        "TROIA Li.",
-        "TROIA S.",
-        "LANZA M."
+        "DI PAOLA DARIO",
+        "CRUCITTI ANDREA",
+        "MACALUSO FABRIZIO",
+        "BELLUOMO LORENZO"
       ],
       "matches": [
         {
@@ -191,10 +191,10 @@
     "D": {
       "name": "Girone D",
       "players": [
-        "GRECO F.",
-        "PRATO SANZARO G.",
-        "DI PAOLA D.",
-        "MANIA G."
+        "MANIA GIUSEPPE",
+        "CONFALONE FORTUNATO",
+        "PILADE ROBERTO",
+        "ZAPPULLA RENATO"
       ],
       "matches": [
         {
@@ -250,10 +250,10 @@
     "E": {
       "name": "Girone E",
       "players": [
-        "MACALUSO F.",
-        "FERRER DAVO' R.",
-        "RIZZO D.",
-        "CRUCITTI A."
+        "SIGNINI FRANCESCO",
+        "CATANIA VINCENZO",
+        "PRATO SANZARO GABRIELE",
+        "TROIA LINO"
       ],
       "matches": [
         {
@@ -309,10 +309,10 @@
     "F": {
       "name": "Girone F",
       "players": [
-        "RIDOLFO F.",
-        "BELLUOMO L.",
-        "PILADE R.",
-        "FARACI R."
+        "ACCARDO ALESSANDRO",
+        "CANTONE FRANCESCO",
+        "RIZZO DARIO",
+        "TROIA LORENZO"
       ],
       "matches": [
         {
@@ -368,9 +368,9 @@
     "G": {
       "name": "Girone G",
       "players": [
-        "ARMENIA G.",
-        "DI GREGORIO G.",
-        "TROIA L."
+        "ARMENIA GIANMARCO",
+        "BALDACCHINO DANTE",
+        "TROIA STEFANO"
       ],
       "matches": [
         {
