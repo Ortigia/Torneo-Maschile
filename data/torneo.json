@@ -1,7 +1,7 @@
 {
   "meta": {
-    "revision": 6,
-    "updatedAt": "2026-12-05T15:15:50.178Z",
+    "revision": 7,
+    "updatedAt": "2026-12-05T15:19:02.704Z",
     "updatedBy": "Ortigia"
   },
   "config": {
@@ -16,8 +16,8 @@
       "players": [
         "CANTONE F",
         "TROIA S.",
-        "TROIAL.",
-        "TROIA L.no"
+        "CRUCITTI A.",
+        "SPATOLA A."
       ],
       "matches": [
         {
@@ -75,8 +75,8 @@
       "players": [
         "ATANASIO F.",
         "GIANSIRACUSA D.",
-        "CRUCITTI A.",
-        "SPATOLA A."
+        "ARMENIA G.",
+        "BELLUOMO L."
       ],
       "matches": [
         {
@@ -134,8 +134,8 @@
       "players": [
         "RIZZO D.",
         "FERRER DAVO' R.",
-        "ARMENIA G.",
-        "BELLUOMO L."
+        "TROIA L.no",
+        "BALDACCHINO D."
       ],
       "matches": [
         {
@@ -194,7 +194,7 @@
         "DI PAOLA D.",
         "SIGNINI F.",
         "PILADE R.",
-        "BALDACCHINO D."
+        "CONFALONE F."
       ],
       "matches": [
         {
@@ -252,7 +252,7 @@
       "players": [
         "ZAPPULLA R.",
         "PRATO SARZANO G.",
-        "GIANNI G."
+        "TROIAL."
       ],
       "matches": [
         {
@@ -286,7 +286,7 @@
       "players": [
         "MANIAG.",
         "MACALUSO .F",
-        "CONFALONE F."
+        "GIANNI G."
       ],
       "matches": [
         {
