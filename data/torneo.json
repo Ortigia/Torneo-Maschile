@@ -1,11 +1,11 @@
 {
   "meta": {
-    "revision": 5,
-    "updatedAt": "2026-12-01T09:25:20.274Z",
+    "revision": 6,
+    "updatedAt": "2026-12-05T15:15:50.178Z",
     "updatedBy": "Ortigia"
   },
   "config": {
-    "campi": 2,
+    "campi": 3,
     "slotMin": 25,
     "start": "09:00",
     "giorni": 1
@@ -14,10 +14,10 @@
     "A": {
       "name": "Girone A",
       "players": [
-        "ATANASIO FEDERICO",
-        "FERRER DAVO' RICCARDO MANUEL",
-        "GIANNI GIULIO",
-        "GIANSIRACUSA DANIELE"
+        "CANTONE F",
+        "TROIA S.",
+        "TROIAL.",
+        "TROIA L.no"
       ],
       "matches": [
         {
@@ -73,10 +73,10 @@
     "B": {
       "name": "Girone B",
       "players": [
-        "DI PAOLA DARIO",
-        "FARACI RAFFAELE",
-        "MACALUSO FABRIZIO",
-        "SPATOLA ANDREA"
+        "ATANASIO F.",
+        "GIANSIRACUSA D.",
+        "CRUCITTI A.",
+        "SPATOLA A."
       ],
       "matches": [
         {
@@ -132,10 +132,10 @@
     "C": {
       "name": "Girone C",
       "players": [
-        "MANIA GIUSEPPE",
-        "DI GREGORIO GINO",
-        "PILADE ROBERTO",
-        "BELLUOMO LORENZO"
+        "RIZZO D.",
+        "FERRER DAVO' R.",
+        "ARMENIA G.",
+        "BELLUOMO L."
       ],
       "matches": [
         {
@@ -191,10 +191,10 @@
     "D": {
       "name": "Girone D",
       "players": [
-        "SIGNINI FRANCESCO",
-        "CRUCITTI ANDREA",
-        "PRATO SANZARO GABRIELE",
-        "ZAPPULLA RENATO"
+        "DI PAOLA D.",
+        "SIGNINI F.",
+        "PILADE R.",
+        "BALDACCHINO D."
       ],
       "matches": [
         {
@@ -250,57 +250,32 @@
     "E": {
       "name": "Girone E",
       "players": [
-        "ACCARDO ALESSANDRO",
-        "CONFALONE FORTUNATO",
-        "RIZZO DARIO",
-        "TROIA LINO"
+        "ZAPPULLA R.",
+        "PRATO SARZANO G.",
+        "GIANNI G."
       ],
       "matches": [
         {
           "id": "E1",
           "turn": "T1",
-          "p1": 0,
-          "p2": 3,
+          "p1": 1,
+          "p2": 2,
           "s1": "",
           "s2": ""
         },
         {
           "id": "E2",
-          "turn": "T1",
-          "p1": 1,
+          "turn": "T2",
+          "p1": 0,
           "p2": 2,
           "s1": "",
           "s2": ""
         },
         {
           "id": "E3",
-          "turn": "T2",
-          "p1": 0,
-          "p2": 2,
-          "s1": "",
-          "s2": ""
-        },
-        {
-          "id": "E4",
-          "turn": "T2",
-          "p1": 1,
-          "p2": 3,
-          "s1": "",
-          "s2": ""
-        },
-        {
-          "id": "E5",
           "turn": "T3",
           "p1": 0,
           "p2": 1,
-          "s1": "",
-          "s2": ""
-        },
-        {
-          "id": "E6",
-          "turn": "T3",
-          "p1": 2,
-          "p2": 3,
           "s1": "",
           "s2": ""
         }
@@ -309,9 +284,9 @@
     "F": {
       "name": "Girone F",
       "players": [
-        "ARMENIA GIANMARCO",
-        "CATANIA VINCENZO",
-        "TROIA STEFANO"
+        "MANIAG.",
+        "MACALUSO .F",
+        "CONFALONE F."
       ],
       "matches": [
         {
@@ -339,45 +314,11 @@
           "s2": ""
         }
       ]
-    },
-    "G": {
-      "name": "Girone G",
-      "players": [
-        "BALDACCHINO DANTE",
-        "CANTONE FRANCESCO",
-        "TROIA LORENZO"
-      ],
-      "matches": [
-        {
-          "id": "G1",
-          "turn": "T1",
-          "p1": 1,
-          "p2": 2,
-          "s1": "",
-          "s2": ""
-        },
-        {
-          "id": "G2",
-          "turn": "T2",
-          "p1": 0,
-          "p2": 2,
-          "s1": "",
-          "s2": ""
-        },
-        {
-          "id": "G3",
-          "turn": "T3",
-          "p1": 0,
-          "p2": 1,
-          "s1": "",
-          "s2": ""
-        }
-      ]
     }
   },
   "ko": {
     "size": 32,
-    "byes": 6,
+    "byes": 10,
     "rounds": [
       {
         "key": "r1",
@@ -415,26 +356,28 @@
             "short": "Prelim. 3",
             "label": "Prelim. 3 (#8 vs #25)",
             "t1": "Seed #8",
-            "t2": "Seed #25",
+            "t2": "BYE",
             "s1": "",
             "s2": "",
             "seeds": [
               8,
               25
-            ]
+            ],
+            "bye": true
           },
           {
             "id": "r1-4",
             "short": "Prelim. 4",
             "label": "Prelim. 4 (#9 vs #24)",
             "t1": "Seed #9",
-            "t2": "Seed #24",
+            "t2": "BYE",
             "s1": "",
             "s2": "",
             "seeds": [
               9,
               24
-            ]
+            ],
+            "bye": true
           },
           {
             "id": "r1-5",
@@ -522,26 +465,28 @@
             "short": "Prelim. 11",
             "label": "Prelim. 11 (#7 vs #26)",
             "t1": "Seed #7",
-            "t2": "Seed #26",
+            "t2": "BYE",
             "s1": "",
             "s2": "",
             "seeds": [
               7,
               26
-            ]
+            ],
+            "bye": true
           },
           {
             "id": "r1-12",
             "short": "Prelim. 12",
             "label": "Prelim. 12 (#10 vs #23)",
             "t1": "Seed #10",
-            "t2": "Seed #23",
+            "t2": "BYE",
             "s1": "",
             "s2": "",
             "seeds": [
               10,
               23
-            ]
+            ],
+            "bye": true
           },
           {
             "id": "r1-13",
@@ -616,8 +561,8 @@
             "id": "r2-2",
             "short": "Ottavo 2",
             "label": "Ottavo 2",
-            "t1": "Vinc. Prelim. 3",
-            "t2": "Vinc. Prelim. 4",
+            "t1": "Seed #8",
+            "t2": "Seed #9",
             "s1": "",
             "s2": ""
           },
@@ -652,8 +597,8 @@
             "id": "r2-6",
             "short": "Ottavo 6",
             "label": "Ottavo 6",
-            "t1": "Vinc. Prelim. 11",
-            "t2": "Vinc. Prelim. 12",
+            "t1": "Seed #7",
+            "t2": "Seed #10",
             "s1": "",
             "s2": ""
           },
