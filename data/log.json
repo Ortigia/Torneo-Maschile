@@ -134,5 +134,21 @@
     "rif": "Girone A · T2 · CANTONE F vs CRUCITTI A.",
     "prima": "—",
     "dopo": "5-4"
+  },
+  {
+    "ts": "2026-12-10T20:56:47.819Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T1 · TROIA S. vs CRUCITTI A.",
+    "prima": "4-3",
+    "dopo": "5-4"
+  },
+  {
+    "ts": "2026-12-10T20:56:47.819Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T2 · CANTONE F vs CRUCITTI A.",
+    "prima": "5-4",
+    "dopo": "—"
   }
 ]
