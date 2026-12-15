@@ -174,5 +174,237 @@
     "rif": "Girone F · T3 · MANIAG. vs MACALUSO .F",
     "prima": "1-4",
     "dopo": "4-1"
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "azione",
+    "rif": "Importazione da file JSON",
+    "prima": "",
+    "dopo": ""
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "azione",
+    "rif": "Nuovo torneo: 24 giocatori, 6 gironi, tabellone da 32 (8 bye)",
+    "prima": "",
+    "dopo": ""
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "azione",
+    "rif": "Nuovo torneo: 24 giocatori, 6 gironi, tabellone da 32 (8 bye)",
+    "prima": "",
+    "dopo": ""
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone A · posizione 1",
+    "prima": "DI PAOLA D.",
+    "dopo": "TROIA S."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone A · posizione 3",
+    "prima": "TROIA L.no",
+    "dopo": "SPATOLA A."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone A · posizione 4",
+    "prima": "BALDACCHINO D.",
+    "dopo": "CRUCITTI A."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone A · T1 · TROIA S. vs CRUCITTI A.",
+    "prima": "—",
+    "dopo": "5-4"
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone B · posizione 1",
+    "prima": "GIANSIRACUSA D.",
+    "dopo": "ATANASIO F."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone B · posizione 2",
+    "prima": "TROIA Lo.",
+    "dopo": "GIANSIRACUSA D."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone B · posizione 3",
+    "prima": "ZAPPULLA R.",
+    "dopo": "ARMENIA G."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone B · posizione 4",
+    "prima": "ATANASIO F.",
+    "dopo": "BELLUOMO L."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone C · posizione 1",
+    "prima": "MACALUSO .F",
+    "dopo": "RIZZO D."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone C · posizione 2",
+    "prima": "PRATO SARZANO G.",
+    "dopo": "FERRER DAVO' R."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone C · posizione 3",
+    "prima": "ARMENIA G.",
+    "dopo": "TROIA L.no"
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone C · posizione 4",
+    "prima": "RIZZO D.",
+    "dopo": "BALDACCHINO D."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone D · posizione 1",
+    "prima": "BELLUOMO L.",
+    "dopo": "CONFALONE F."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone D · posizione 2",
+    "prima": "MANIA G.",
+    "dopo": "DI PAOLA D."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone D · posizione 3",
+    "prima": "GIANNI G.",
+    "dopo": "MACCA S."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone D · posizione 4",
+    "prima": "FARACI R.",
+    "dopo": "PILADE R."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone D · T1 · CONFALONE F. vs PILADE R.",
+    "prima": "—",
+    "dopo": "4-2"
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone E · posizione 1",
+    "prima": "SPATOLA A.",
+    "dopo": "ZAPPULLA R."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone E · posizione 2",
+    "prima": "MACCA S.",
+    "dopo": "PRATO SARZANO G."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone E · posizione 3",
+    "prima": "FERRER DAVO' R.",
+    "dopo": "TROIA Lo."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone E · posizione 4",
+    "prima": "CRUCITTI A.",
+    "dopo": "FARACI R."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone F · posizione 1",
+    "prima": "TROIA S.",
+    "dopo": "MANIA G."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone F · posizione 2",
+    "prima": "PILADE R.",
+    "dopo": "MACALUSO .F"
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone F · posizione 3",
+    "prima": "CONFALONE F.",
+    "dopo": "GIANNI G."
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone F · T1 · MACALUSO .F vs GIANNI G.",
+    "prima": "—",
+    "dopo": "4-1"
+  },
+  {
+    "ts": "2026-12-15T11:08:54.015Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone F · T3 · MANIA G. vs MACALUSO .F",
+    "prima": "—",
+    "dopo": "4-1"
   }
 ]

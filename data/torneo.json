@@ -1,7 +1,7 @@
 {
   "meta": {
-    "revision": 14,
-    "updatedAt": "2026-12-12T12:14:59.777Z",
+    "revision": 15,
+    "updatedAt": "2026-12-15T11:08:54.015Z",
     "updatedBy": "Ortigia"
   },
   "config": {
@@ -14,10 +14,10 @@
     "A": {
       "name": "Girone A",
       "players": [
-        "CANTONE F",
         "TROIA S.",
-        "CRUCITTI A.",
-        "SPATOLA A."
+        "CANTONE F",
+        "SPATOLA A.",
+        "CRUCITTI A."
       ],
       "matches": [
         {
@@ -25,16 +25,16 @@
           "turn": "T1",
           "p1": 0,
           "p2": 3,
-          "s1": "",
-          "s2": ""
+          "s1": "5",
+          "s2": "4"
         },
         {
           "id": "A2",
           "turn": "T1",
           "p1": 1,
           "p2": 2,
-          "s1": "5",
-          "s2": "4"
+          "s1": "",
+          "s2": ""
         },
         {
           "id": "A3",
@@ -191,10 +191,10 @@
     "D": {
       "name": "Girone D",
       "players": [
+        "CONFALONE F.",
         "DI PAOLA D.",
-        "SIGNINI F.",
-        "PILADE R.",
-        "CONFALONE F."
+        "MACCA S.",
+        "PILADE R."
       ],
       "matches": [
         {
@@ -202,8 +202,8 @@
           "turn": "T1",
           "p1": 0,
           "p2": 3,
-          "s1": "",
-          "s2": ""
+          "s1": "4",
+          "s2": "2"
         },
         {
           "id": "D2",
@@ -242,8 +242,8 @@
           "turn": "T3",
           "p1": 2,
           "p2": 3,
-          "s1": "2",
-          "s2": "4"
+          "s1": "",
+          "s2": ""
         }
       ]
     },
@@ -252,11 +252,20 @@
       "players": [
         "ZAPPULLA R.",
         "PRATO SARZANO G.",
-        "TROIAL."
+        "TROIA Lo.",
+        "FARACI R."
       ],
       "matches": [
         {
           "id": "E1",
+          "turn": "T1",
+          "p1": 0,
+          "p2": 3,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "E2",
           "turn": "T1",
           "p1": 1,
           "p2": 2,
@@ -264,7 +273,7 @@
           "s2": ""
         },
         {
-          "id": "E2",
+          "id": "E3",
           "turn": "T2",
           "p1": 0,
           "p2": 2,
@@ -272,10 +281,26 @@
           "s2": ""
         },
         {
-          "id": "E3",
+          "id": "E4",
+          "turn": "T2",
+          "p1": 1,
+          "p2": 3,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "E5",
           "turn": "T3",
           "p1": 0,
           "p2": 1,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "E6",
+          "turn": "T3",
+          "p1": 2,
+          "p2": 3,
           "s1": "",
           "s2": ""
         }
@@ -284,13 +309,22 @@
     "F": {
       "name": "Girone F",
       "players": [
-        "MANIAG.",
+        "MANIA G.",
         "MACALUSO .F",
-        "GIANNI G."
+        "GIANNI G.",
+        "BELFIORE F."
       ],
       "matches": [
         {
           "id": "F1",
+          "turn": "T1",
+          "p1": 0,
+          "p2": 3,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "F2",
           "turn": "T1",
           "p1": 1,
           "p2": 2,
@@ -298,7 +332,7 @@
           "s2": "1"
         },
         {
-          "id": "F2",
+          "id": "F3",
           "turn": "T2",
           "p1": 0,
           "p2": 2,
@@ -306,19 +340,35 @@
           "s2": ""
         },
         {
-          "id": "F3",
+          "id": "F4",
+          "turn": "T2",
+          "p1": 1,
+          "p2": 3,
+          "s1": "",
+          "s2": ""
+        },
+        {
+          "id": "F5",
           "turn": "T3",
           "p1": 0,
           "p2": 1,
           "s1": "4",
           "s2": "1"
+        },
+        {
+          "id": "F6",
+          "turn": "T3",
+          "p1": 2,
+          "p2": 3,
+          "s1": "",
+          "s2": ""
         }
       ]
     }
   },
   "ko": {
     "size": 32,
-    "byes": 10,
+    "byes": 8,
     "rounds": [
       {
         "key": "r1",
@@ -370,14 +420,13 @@
             "short": "Prelim. 4",
             "label": "Prelim. 4 (#9 vs #24)",
             "t1": "Seed #9",
-            "t2": "BYE",
+            "t2": "Seed #24",
             "s1": "",
             "s2": "",
             "seeds": [
               9,
               24
-            ],
-            "bye": true
+            ]
           },
           {
             "id": "r1-5",
@@ -479,14 +528,13 @@
             "short": "Prelim. 12",
             "label": "Prelim. 12 (#10 vs #23)",
             "t1": "Seed #10",
-            "t2": "BYE",
+            "t2": "Seed #23",
             "s1": "",
             "s2": "",
             "seeds": [
               10,
               23
-            ],
-            "bye": true
+            ]
           },
           {
             "id": "r1-13",
@@ -562,7 +610,7 @@
             "short": "Ottavo 2",
             "label": "Ottavo 2",
             "t1": "Seed #8",
-            "t2": "Seed #9",
+            "t2": "Vinc. Prelim. 4",
             "s1": "",
             "s2": ""
           },
@@ -598,7 +646,7 @@
             "short": "Ottavo 6",
             "label": "Ottavo 6",
             "t1": "Seed #7",
-            "t2": "Seed #10",
+            "t2": "Vinc. Prelim. 12",
             "s1": "",
             "s2": ""
           },
