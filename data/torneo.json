@@ -1,7 +1,7 @@
 {
   "meta": {
-    "revision": 20,
-    "updatedAt": "2026-12-18T20:30:24.097Z",
+    "revision": 21,
+    "updatedAt": "2026-12-18T20:34:16.771Z",
     "updatedBy": "Ortigia"
   },
   "config": {
@@ -193,7 +193,7 @@
       "players": [
         "CONFALONE F.",
         "DI PAOLA D.",
-        "MACCA S.",
+        "MICCA S.",
         "PILADE R."
       ],
       "matches": [
@@ -234,8 +234,8 @@
           "turn": "T3",
           "p1": 0,
           "p2": 1,
-          "s1": "",
-          "s2": ""
+          "s1": "2",
+          "s2": "4"
         },
         {
           "id": "D6",
@@ -261,8 +261,8 @@
           "turn": "T1",
           "p1": 0,
           "p2": 3,
-          "s1": "4",
-          "s2": "1"
+          "s1": "0",
+          "s2": "0"
         },
         {
           "id": "E2",

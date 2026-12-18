@@ -446,5 +446,29 @@
     "rif": "Girone E · T1 · ZAPPULLA R. vs FARACI R.",
     "prima": "—",
     "dopo": "4-1"
+  },
+  {
+    "ts": "2026-12-18T20:34:16.771Z",
+    "utente": "Ortigia",
+    "tipo": "nome",
+    "rif": "Girone D · posizione 3",
+    "prima": "MACCA S.",
+    "dopo": "MICCA S."
+  },
+  {
+    "ts": "2026-12-18T20:34:16.771Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone D · T3 · CONFALONE F. vs DI PAOLA D.",
+    "prima": "—",
+    "dopo": "2-4"
+  },
+  {
+    "ts": "2026-12-18T20:34:16.771Z",
+    "utente": "Ortigia",
+    "tipo": "risultato",
+    "rif": "Girone E · T1 · ZAPPULLA R. vs FARACI R.",
+    "prima": "4-1",
+    "dopo": "0-0"
   }
 ]
