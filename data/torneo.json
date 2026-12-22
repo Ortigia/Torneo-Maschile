@@ -1,7 +1,7 @@
 {
   "meta": {
-    "revision": 23,
-    "updatedAt": "2026-12-22T17:01:37.770Z",
+    "revision": 24,
+    "updatedAt": "2026-12-22T18:30:34.156Z",
     "updatedBy": "Ortigia"
   },
   "config": {
@@ -41,8 +41,8 @@
           "turn": "T2",
           "p1": 0,
           "p2": 2,
-          "s1": "",
-          "s2": ""
+          "s1": "1",
+          "s2": "4"
         },
         {
           "id": "A4",
